@@ -1,32 +1,20 @@
 ---
 name: codex-workflow
-description: Choose an execution approach for ambiguous engineering work, prepare substantial implementation handoffs, or coordinate dependent work, context, review and closure. Clear bounded tasks can follow project instructions directly; specialized PR/CI, test and documentation tasks have their own skills.
+description: Help choose an approach for ambiguous engineering work, hand off a task, or coordinate authorized workers and review. Skip routine implementation with a clear outcome and check.
 ---
 
 # Codex Workflow
 
-Use the lightest control loop that can produce the requested evidence-backed result.
-This plugin provides methods, not repository policy or extra authorization. Current task
-instructions and binding project contracts control; explain a real conflict instead of
-silently changing the task. Discover local owners rather than importing another project's rules.
+Start from the user's outcome and the project's rules. If you can make the change and
+verify it directly, proceed. No workflow document or extra agent is required by this skill.
 
-Start the assignment with the outcome and observable evidence, not a script for the agent. Use a direct brief when one owner can finish; add planning or independent review where coordination or risk actually warrants it.
+Open only the reference that answers a live question.
 
-Read only the reference that resolves the present decision:
+- [Scope and exploration](references/modes.md) when the outcome is uncertain or iteration matters.
+- [Handoff](references/planning.md) when another person or session needs to act.
+- [Delegation and review](references/orchestration.md) when splitting work or checking a risky decision.
+- [Context](references/context.md) when deciding what to carry into the next session.
+- [Evidence](references/evidence.md) when deciding whether a result proves the claim.
+- [Model defaults](references/models.md) when choosing a model or effort.
 
-| Decision | Reference |
-| --- | --- |
-| Bounded result, exploratory campaign, coordinated outcome, or Persistent mode? | [Modes](references/modes.md) |
-| Substantial design/planning or a handoff to another execution context? | [Planning and deeper checks](references/planning.md) |
-| Authorized delegation, registered roles, review or integration? | [Orchestration](references/orchestration.md) |
-| Continue, compact or change an expensive working context? | [Context economics](references/context.md) |
-| What evidence is enough, what remains valid, and when to stop? | [Evidence and closure](references/evidence.md) |
-| An actual model/effort or environment choice? | [Revisable defaults](references/models.md) |
-
-Use the package's `pr-ci`, `test-audit`, `docs-gardening` or `complexity-discipline`
-skill for its distinct task when available. Use `codex-workflow-setup` for project integration.
-Do not load those skills merely because they exist. A host without repository access can
-help plan from supplied evidence, but cannot claim source inspection, checks or mutations.
-
-Conclude with the result, evidence sufficient for the decision, and material remaining gaps.
-Do not manufacture a plan, goal, agent topology or review to demonstrate use of the workflow.
+The project owns mandatory gates. A method, role or tool never expands permission.
