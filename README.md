@@ -7,7 +7,7 @@ This repository is its canonical source. It is an independent project, not an of
 
 | Skill | Use when |
 | --- | --- |
-| [codex-workflow](skills/codex-workflow/SKILL.md) | Choosing an uncertain control loop, substantial planning/handoffs, coordination, context, review or closure |
+| [codex-workflow](skills/codex-workflow/SKILL.md) | Resolving ambiguity, handing off work or coordinating review |
 | [codex-workflow-setup](skills/codex-workflow-setup/SKILL.md) | Explicitly integrating or reconciling a project |
 | [pr-ci](skills/pr-ci/SKILL.md) | PR metadata, hosted failure diagnosis, authorized fixes or requested monitoring |
 | [test-audit](skills/test-audit/SKILL.md) | Test value, scoped audits/pruning or fixture diagnosis |
@@ -48,6 +48,12 @@ Plugin Creator. Installed caches and release archives are outputs, not editing l
 existing plugins with their observed current release ID; do not create a second plugin for an upgrade.
 Keep returned account-specific IDs/release metadata in ignored `.local-evidence/`, outside the portable
 package. Private creation does not authorize public sharing or directory submission.
+
+Before publishing, compare the current private release with the repository version and files.
+Reconcile unexpected differences first. Build from the merged revision, update the existing
+private plugin with the observed release ID, then read back the saved files. Compare text with
+normalized line endings and check the host-generated compatibility manifest separately.
+Keep the source revision with the release ID in local evidence.
 
 ## Validation and packaging
 

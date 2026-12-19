@@ -31,7 +31,7 @@ The old `standard/` documents have been replaced by the shared references:
 | Context selection and continuation | [Context](skills/codex-workflow/references/context.md) |
 | Model and effort defaults | [Models](skills/codex-workflow/references/models.md), plus actual role configuration |
 | Evidence reuse, operational observations and stopping | [Evidence](skills/codex-workflow/references/evidence.md) |
-| Mandatory operating minimum | [AGENTS fragment](templates/AGENTS-workflow.md), adapted to project instructions |
+| Example operating fragment | [AGENTS fragment](templates/AGENTS-workflow.md), adapted to project instructions |
 
 Install/verify the plugin before removing local procedures that rely on it. Transfer unique local
 facts to their real owner, replace active links and triggers, and then retire the superseded copies.
