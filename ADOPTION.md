@@ -25,12 +25,9 @@ The old `standard/` documents have been replaced by the shared references:
 
 | Previous source | Current owner |
 | --- | --- |
-| Workflow modes and exploration | [Modes](skills/codex-workflow/references/modes.md) |
-| Planning handoff and acceptance | [Planning](skills/codex-workflow/references/planning.md) |
+| Scope, planning, handoff, context and evidence | [Codex Workflow](skills/codex-workflow/SKILL.md) |
 | Delegation, role integrity, review and integration | [Orchestration](skills/codex-workflow/references/orchestration.md) |
-| Context selection and continuation | [Context](skills/codex-workflow/references/context.md) |
 | Model and effort defaults | [Models](skills/codex-workflow/references/models.md), plus actual role configuration |
-| Evidence reuse, operational observations and stopping | [Evidence](skills/codex-workflow/references/evidence.md) |
 | Example operating fragment | [AGENTS fragment](templates/AGENTS-workflow.md), adapted to project instructions |
 
 Install/verify the plugin before removing local procedures that rely on it. Transfer unique local

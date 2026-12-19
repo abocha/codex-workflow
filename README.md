@@ -14,8 +14,9 @@ This repository is its canonical source. It is an independent project, not an of
 | [docs-gardening](skills/docs-gardening/SKILL.md) | Consequential documentation drift, consolidation and lifecycle cleanup |
 | [complexity-discipline](skills/complexity-discipline/SKILL.md) | Non-trivial structural-complexity judgment |
 
-Skills load relevant references progressively. Ordinary bounded work follows the project's sources
-directly. No server, connector or new MCP service is required. Actual repository access, hosted
+Ordinary work starts with the project's own sources. Each skill can be used directly.
+Only open a supporting file for a specific decision, such as assigning a reviewer or diagnosing
+a stale fixture. No server, connector or new MCP service is required. Actual repository access, hosted
 credentials and custom-role registration depend on the host; the plugin does not provide them.
 
 ## Install and integrate
