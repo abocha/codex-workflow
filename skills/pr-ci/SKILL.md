@@ -41,5 +41,5 @@ state changes. Stop at the requested completion/failure boundary or required use
 Merge, release and deployment retain their own authorization and project gates.
 
 Report PR identity, actions actually taken, exact hosted/local evidence, observed check state,
-and remaining maintainer-owned steps. Apply [evidence and closure](../codex-workflow/references/evidence.md)
-when evidence reuse or further investigation is in question.
+and remaining maintainer-owned steps. Recheck the current head and required checks before
+an authorized merge. Reuse earlier results only while the relevant inputs remain unchanged.

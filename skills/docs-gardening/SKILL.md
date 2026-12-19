@@ -1,32 +1,26 @@
 ---
 name: docs-gardening
-description: Resolve consequential documentation drift, confusing task routes, consolidation or lifecycle cleanup after a cutover. Ordinary isolated documentation edits can update their owner directly without a gardening campaign.
+description: Resolve conflicting guidance, broken task routes or obsolete documentation after a change. Skip isolated edits with a clear owner.
 ---
 
-# Documentation gardening
+# Documentation review
 
-Make the scoped task route support correct decisions. Mechanical green, age, link counts and
-wording polish do not establish semantic correctness. Local governance owns lifecycle policy,
-verification dates, required checks and generated inventories.
+Pick a task the reader needs to complete. Follow its links and check the claim at the
+surface it describes. A default in source, an API response and a deployed setting can
+all differ. Compare the observed behavior with the binding contract before deciding
+whether the defect belongs in the code, the prose or an unresolved product decision.
 
-Choose the relevant entry question:
+- Keep accurate guidance, including concise summaries. Age, overlap and zero inbound links
+  are leads. None alone establishes that a document is obsolete.
+- Correct a material error at its owner. If two sources compete, choose the authoritative
+  one, transfer unique constraints and repair callers and links in the same change.
+- Before archiving or removing a superseded source, preserve useful procedures and historical
+  evidence. Add new dated observations separately. Keep generated inventories with their
+  generators.
+- When evidence cannot settle a decision, name the missing fact, who can resolve it and
+  how it affects the reader. Stay within the requested scope, including read-only audits.
 
-- A change retires a concept, moves ownership or finishes a plan: follow the changed behavior,
-  its documented claims and known consumers. Repair routes in the same change.
-- A named claim or route is suspect: walk a representative task and inspect the actual surface
-  the prose describes. Give evidence room to support KEEP.
-- Requested maintenance: use still-applicable reports as leads; generate a fresh snapshot only
-  when it answers the question. Age/overlap/no-link heuristics are not archival verdicts.
-
-Read [semantic review and disposition](references/semantic-review.md) for the investigation.
-Prefer the corrected owner, repaired consumers and a concise task explanation over a new ledger.
-Read-only requests remain read-only; the skill adds no tracker, provider, production or data authority.
-
-Apply project-specific docs checks and freshness-date requirements. An audit of selected claims
-does not establish full-document verification. Preserve historical observations/provenance and
-move still-useful procedures before archiving completed execution context.
-
-Finish when the scoped route supports sound decisions, material contradictions are resolved,
-unique constraints survive, required evidence exists and remaining consequential uncertainty
-has an owner. Apply [evidence and closure](../codex-workflow/references/evidence.md) rather than
-continuing cosmetic refinement or broad archaeology.
+Walk the task again and run the project's required checks. Respect local verification-date
+rules. A working link does not prove the guidance correct, and checking selected claims
+does not establish whole-document freshness. Report material gaps without adding a new
+tracking document unless the project needs one.
