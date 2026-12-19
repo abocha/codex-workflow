@@ -16,6 +16,12 @@ Use the lightest mode that can produce the next useful evidence-backed result.
 
 Do not manufacture a plan, durable goal, primary orchestrator, delegation, or review simply because the workflow supports them.
 
+### Persistent mode is a runtime choice
+
+Consider Persistent mode for an open-ended or difficult assignment that benefits from several cycles of trying, inspecting the result, and refining it: a polished interactive artifact, a difficult diagnosis, or a design that benefits from comparing alternatives. Give the intended audience and result, real constraints, and a meaningful finish line. Stop when the agreed result is verified or a real boundary is reached, not when the available time or quota runs out. A routine edit or an assignment without a way to judge progress is not a good candidate.
+
+Persistent mode extends one task where supported; it is not a durable multi-turn Goal and does not require `/goal`. Do not create a runtime Goal by default. Keep it for explicitly approved work that genuinely needs durable outcome tracking. Neither option changes authorization or review requirements. [OpenAI's Persistent mode announcement](https://openai.com/index/introducing-gpt-6-3-astra/#persistent-mode)
+
 ## Select from uncertainty, not task size
 
 ### Atomic task

@@ -10,11 +10,13 @@ This plugin provides methods, not repository policy or extra authorization. Curr
 instructions and binding project contracts control; explain a real conflict instead of
 silently changing the task. Discover local owners rather than importing another project's rules.
 
+Start the assignment with the outcome and observable evidence, not a script for the agent. Use a direct brief when one owner can finish; add planning or independent review where coordination or risk actually warrants it.
+
 Read only the reference that resolves the present decision:
 
 | Decision | Reference |
 | --- | --- |
-| Bounded result, exploratory campaign, or stable outcome needing coordination? | [Modes](references/modes.md) |
+| Bounded result, exploratory campaign, coordinated outcome, or Persistent mode? | [Modes](references/modes.md) |
 | Substantial design/planning or a handoff to another execution context? | [Planning and deeper checks](references/planning.md) |
 | Authorized delegation, registered roles, review or integration? | [Orchestration](references/orchestration.md) |
 | Continue, compact or change an expensive working context? | [Context economics](references/context.md) |

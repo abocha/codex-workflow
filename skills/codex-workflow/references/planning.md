@@ -8,6 +8,14 @@ Use [workflow selection](modes.md) to decide whether Goal execution is appropria
 
 This file owns the handoff contract between planning and execution. Runtime delegation, role routing, review routing, context selection, and primary-agent integration belong in [orchestration](orchestration.md).
 
+## Start with the outcome
+
+A direct brief is enough when one owner can carry the work through. Say what should be different, for whom and why, what must stay true, and what result will show it works. Give material facts or source links; omit trivia, repeated repository policy, and unneeded instructions about how to explore, design, implement, or verify. Label examples so they do not become accidental limits. Make a plan when coordination or an expensive decision warrants one, not just because the problem is hard.
+
+For example: “Make it possible for an admin to change the default homework model without editing environment variables. Learners should still see one Generate button, with visible feedback while they wait. Keep the homework prompt unchanged. Return a PR that makes the new behavior easy to see and verify.” The brief specifies the experience and deliverable, not a component tree, a list of test commands, or a review topology.
+
+For Astra, try removing redundant procedural guidance one piece at a time while keeping real product, repository, and output constraints. Leave room for independent judgment and alternate approaches inside the approved scope. [OpenAI GPT-6.3 prompting guide](https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.3-astra#prompting-best-practices)
+
 ## 1. When a handoff is ready
 
 Create an implementation handoff when the desired outcome is stable enough to implement, material design and scope decisions have the required human approval, acceptance can be stated in observable terms, and dependent implementation work benefits from one shared completion contract.
